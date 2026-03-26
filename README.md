@@ -1,4 +1,4 @@
-# 📘 Word Embeddings Study Notebook
+# 📘 Word Embeddings
 
 ## 🧠 Project Overview
 
