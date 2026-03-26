@@ -52,7 +52,7 @@ By working through this project, you will:
 #### Formula:
 
 $$
-\text{cosine\_similarity}(u, v) = \frac{u \cdot v}{$|u$| $|v$|}
+\text{cosine \similarity}(u, v) = \frac{u \cdot v}{$|u$| $|v$|}
 $$
 
 #### Key Idea:
