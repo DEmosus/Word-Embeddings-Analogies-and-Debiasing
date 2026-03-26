@@ -52,3 +52,6 @@ Thumbs.db
 *.weights
 *.h5
 data/glove.6B.50d.txt
+data/glove.6B.50d.txt
+
+data/
