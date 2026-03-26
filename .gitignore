@@ -51,3 +51,4 @@ Thumbs.db
 *.ckpt
 *.weights
 *.h5
+data/glove.6B.50d.txt
